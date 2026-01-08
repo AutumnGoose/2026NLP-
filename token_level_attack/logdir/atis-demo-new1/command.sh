@@ -1,0 +1,2 @@
+CUDA_VISIBLE_DEVICES=1 python run_ner.py --model_name_or_path ..//generate_visual_tensor/models/bert-base-uncased --train_file data/atis/train_temp_processed.json --validation_file data/atis/dev_temp_processed.json --test_file data/atis/test_temp_processed.json --output_dir logdir/atis-demo-new1 --do_train --do_eval --num_train_epochs 3 --per_gpu_train_batch_size 8 --overwrite_output_dir --id2label_file data/atis/id2label.json
+tensorboard --logdir logdir/atis-demo-new1\tensorboard --bind_all
